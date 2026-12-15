@@ -1,0 +1,44 @@
+{
+  "name": "matching-app-reply-assist",
+  "version": "0.1.0",
+  "private": false,
+  "description": "マッチングアプリでの会話を支援するAI返信ボットのデモアプリケーション",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yamada-daniel0323/matching-app-reply-assist.git"
+  },
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "dev": "node scripts/check-env.js && next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@radix-ui/react-label": "^2.1.8",
+    "@radix-ui/react-slot": "^1.2.4",
+    "chromadb": "^3.3.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "js-yaml": "^4.1.1",
+    "lucide-react": "^0.563.0",
+    "next": "16.1.6",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "tailwind-merge": "^3.4.0",
+    "tailwindcss-animate": "^1.0.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.1.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
